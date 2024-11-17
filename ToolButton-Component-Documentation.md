@@ -285,4 +285,3 @@ const DrawTool = () => {
 ## Questions?
 
 For additional support or questions about implementing the ToolButton component, please reach out to the development team or refer to the React Aria documentation.
-```
