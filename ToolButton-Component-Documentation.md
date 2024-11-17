@@ -1,6 +1,4 @@
-# ToolButton Component Documentation
-
-The `ToolButton` component is a reusable, accessible button component built with React Aria that provides a consistent look and feel across our application while ensuring proper accessibility features.
+### The `ToolButton` component is a reusable, accessible button component built with React Aria that provides a consistent look and feel across our application while ensuring proper accessibility features.
 
 ## Features
 
